@@ -1,0 +1,18 @@
+{
+  "name": "fastai",
+  "version": "1.0.0",
+  "title": "مكتبة fastai للغة APL",
+  "description": "التعلم العميق المبسط. كلمات عربية للغة APL تلف حزمة fastai.",
+  "entry": "fastai_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastai"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastai"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastai"
+}
